@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1440">
+    <title>Nexus Digital - Цифровое агентство полного цикла</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   
+    <div id="projectModal" class="modal">
+        <div class="modal-content glass-effect">
+            <span class="close-modal">&times;</span>
+            <h2>Обсудить проект</h2>
+            <form class="project-form" id="project-form">
+                <div class="form-group">
+                    <label class="form-label" for="project-name">Имя</label>
+                    <input type="text" id="project-name" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="project-company">Компания</label>
+                    <input type="text" id="project-company" class="form-input">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="project-email">Email</label>
+                    <input type="email" id="project-email" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="project-budget">Бюджет</label>
+                    <select id="project-budget" class="form-input">
+                        <option value="">Выберите бюджет</option>
+                        <option value="50-100">50 000 - 100 000 ₽</option>
+                        <option value="100-300">100 000 - 300 000 ₽</option>
+                        <option value="300-500">300 000 - 500 000 ₽</option>
+                        <option value="500+">500 000 ₽ и более</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="project-description">О проекте</label>
+                    <textarea id="project-description" class="form-textarea" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div id="caseModal" class="modal">
+        <div class="modal-content glass-effect case-modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="case-modal-body">
+                <!-- Контент будет добавляться через JavaScript -->
+            </div>
+        </div>
+    </div>
+
+  
+    <header class="main-header">
+        <div class="header-glass"></div>
+        <nav class="header-nav">
+            <div class="logo">
+                <span class="logo-icon">⟁</span>
+                <span class="logo-text">Nexus</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#services" class="nav-link">Услуги</a></li>
+                <li><a href="#cases" class="nav-link">Кейсы</a></li>
+                <li><a href="#process" class="nav-link">Процесс</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <button class="cta-button" id="openProjectModal">
+                <span>Обсудить проект</span>
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-word">Создаём</span>
+                <span class="title-word gradient-text">цифровые</span>
+                <span class="title-word">продукты</span>
+            </h1>
+            <p class="hero-subtitle">От идеи до реализации под ключ</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Проектов</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Успешных кейсов</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Лет опыта</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Листайте вниз</span>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card reveal-on-scroll">
+                    <div class="card-icon">🎨</div>
+                    <h3>Веб-дизайн</h3>
+                    <p>Создаем современные и удобные интерфейсы</p>
+                    <div class="card-hover-effect"></div>
+                </div>
+                <div class="service-card reveal-on-scroll">
+                    <div class="card-icon">⚡</div>
+                    <h3>Разработка</h3>
+                    <p>Frontend и Backend разработка любой сложности</p>
+                    <div class="card-hover-effect"></div>
+                </div>
+                <div class="service-card reveal-on-scroll">
+                    <div class="card-icon">📱</div>
+                    <h3>Мобильные приложения</h3>
+                    <p>iOS и Android приложения с нативным качеством</p>
+                    <div class="card-hover-effect"></div>
+                </div>
+                <div class="service-card reveal-on-scroll">
+                    <div class="card-icon">🚀</div>
+                    <h3>Продвижение</h3>
+                    <p>SEO, SMM и контекстная реклама для роста бизнеса</p>
+                    <div class="card-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cases" class="cases">
+        <div class="container">
+            <div class="cases-header">
+                <h2 class="section-title reveal-on-scroll">Наши кейсы</h2>
+                <div class="cases-filter">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="web">Веб-сайты</button>
+                    <button class="filter-btn" data-filter="mobile">Приложения</button>
+                    <button class="filter-btn" data-filter="branding">Брендинг</button>
+                </div>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card reveal-on-scroll" data-category="web" data-case="1">
+                    <div class="case-image">
+                        <div class="case-preview" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>Luxury Watch Store</span>
+                        </div>
+                        <div class="case-overlay">
+                            <button class="view-case" data-case="1">Смотреть кейс</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <h3>Интернет-магазин премиум часов</h3>
+                        <span class="case-category">Веб-разработка</span>
+                    </div>
+                </div>
+                <div class="case-card reveal-on-scroll" data-category="mobile" data-case="2">
+                    <div class="case-image">
+                        <div class="case-preview" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span>FitAI Coach</span>
+                        </div>
+                        <div class="case-overlay">
+                            <button class="view-case" data-case="2">Смотреть кейс</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <h3>Фитнес-приложение с AI-тренером</h3>
+                        <span class="case-category">Мобильная разработка</span>
+                    </div>
+                </div>
+                <div class="case-card reveal-on-scroll" data-category="branding" data-case="3">
+                    <div class="case-image">
+                        <div class="case-preview" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span>Coffee Art</span>
+                        </div>
+                        <div class="case-overlay">
+                            <button class="view-case" data-case="3">Смотреть кейс</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <h3>Ребрендинг кофейной сети</h3>
+                        <span class="case-category">Брендинг</span>
+                    </div>
+                </div>
+                <div class="case-card reveal-on-scroll" data-category="web" data-case="4">
+                    <div class="case-image">
+                        <div class="case-preview" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <span>Bank Portal</span>
+                        </div>
+                        <div class="case-overlay">
+                            <button class="view-case" data-case="4">Смотреть кейс</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <h3>Корпоративный портал для банка</h3>
+                        <span class="case-category">Веб-разработка</span>
+                    </div>
+                </div>
+                <div class="case-card reveal-on-scroll" data-category="mobile" data-case="5">
+                    <div class="case-image">
+                        <div class="case-preview" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <span>Food Express</span>
+                        </div>
+                        <div class="case-overlay">
+                            <button class="view-case" data-case="5">Смотреть кейс</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <h3>Приложение для доставки еды</h3>
+                        <span class="case-category">Мобильная разработка</span>
+                    </div>
+                </div>
+                <div class="case-card reveal-on-scroll" data-category="branding" data-case="6">
+                    <div class="case-image">
+                        <div class="case-preview" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <span>Tech Startup</span>
+                        </div>
+                        <div class="case-overlay">
+                            <button class="view-case" data-case="6">Смотреть кейс</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <h3>Айдентика для IT-стартапа</h3>
+                        <span class="case-category">Брендинг</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">Как мы работаем</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-content">
+                        <h3>Анализ и исследование</h3>
+                        <p>Глубокое изучение бизнеса и целевой аудитории</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-content">
+                        <h3>Прототипирование</h3>
+                        <p>Создание интерактивных прототипов будущего продукта</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-content">
+                        <h3>Дизайн</h3>
+                        <p>Разработка визуальной концепции и пользовательского интерфейса</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-content">
+                        <h3>Разработка</h3>
+                        <p>Воплощение дизайна в работающий продукт с чистым кодом</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-number">05</div>
+                    <div class="timeline-content">
+                        <h3>Тестирование</h3>
+                        <p>Всесторонняя проверка функциональности и пользовательского опыта</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-number">06</div>
+                    <div class="timeline-content">
+                        <h3>Запуск и поддержка</h3>
+                        <p>Деплой проекта и дальнейшее техническое сопровождение</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">Свяжитесь с нами</h2>
+            <form class="contact-form reveal-on-scroll" id="contact-form">
+                <div class="form-group">
+                    <label class="form-label" for="name">Имя</label>
+                    <input type="text" id="name" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input type="email" id="email" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="message">Сообщение</label>
+                    <textarea id="message" class="form-textarea" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить сообщение</button>
+            </form>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">⟁</span>
+                    <span class="logo-text">Nexus Digital</span>
+                </div>
+                <ul class="footer-nav">
+                    <li><a href="#services" class="footer-link">Услуги</a></li>
+                    <li><a href="#cases" class="footer-link">Кейсы</a></li>
+                    <li><a href="#process" class="footer-link">Процесс</a></li>
+                    <li><a href="#contact" class="footer-link">Контакты</a></li>
+                </ul>
+                <div class="footer-social">
+                    <a href="#" class="social-link">FB</a>
+                    <a href="#" class="social-link">IG</a>
+                    <a href="#" class="social-link">TW</a>
+                    <a href="#" class="social-link">IN</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>---Nexus Digital---</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
